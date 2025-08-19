@@ -1,0 +1,25 @@
+{
+  "name": "recommendation-extension",
+  "displayName": "Recommendation Extension",
+  "description": "VS Code extension to analyze code with RAG",
+  "version": "0.0.1",
+  "publisher": "aroued",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:extension.analyzeCode"
+  ],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "extension.analyzeCode",
+        "title": "Analyze Code with RAG"
+      }
+    ]
+  }
+}
